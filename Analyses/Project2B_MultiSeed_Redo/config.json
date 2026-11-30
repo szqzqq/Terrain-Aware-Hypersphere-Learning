@@ -1,0 +1,23 @@
+{
+  "data_root": "../../../../local_data/landslide4sense",
+  "seeds_new": [
+    43,
+    44,
+    45,
+    46
+  ],
+  "historical_seed42_pair_run": "../../local_runs/Terrain_Aux_Paired_v1/runs/seed42",
+  "historical_seed42_pair_package": "../../local_runs/Terrain_Aux_Paired_v1",
+  "historical_seed42_shift_results": "../../local_runs/seed42_shift_result",
+  "device": "auto",
+  "preload_to_ram": true,
+  "scores_tolerance": 1e-05,
+  "padding_mode": "reflect",
+  "offsets_px": [
+    1,
+    2,
+    4
+  ],
+  "output_root": "outputs",
+  "test_policy": "Only after all new paired models are frozen, validation shift analysis complete, and analysis plan locked. Previously inspected Test is exploratory replication, not a new independent holdout."
+}

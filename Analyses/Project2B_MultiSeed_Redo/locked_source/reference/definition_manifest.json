@@ -1,0 +1,150 @@
+{
+  "original_basename": "PROPOSED_FULL_only_VALIDATION_TES.py",
+  "original_sha256": "dece6015fbb068284d46264deea23ff8ac0536affe0c6ccc2ebdf63cccb46573",
+  "definitions": [
+    {
+      "name": "Config",
+      "source_line": 106,
+      "source_end_line": 181,
+      "ast_sha256": "a2db489d0ccfabd6a711e01e02a239b3e7bbaeea96cad5b950d72da47968f4d2"
+    },
+    {
+      "name": "set_seed",
+      "source_line": 71,
+      "source_end_line": 78,
+      "ast_sha256": "21b0e5c7179098e8e3ec21c46d02cff34aa443a39977ad208049ca6686c99e1c"
+    },
+    {
+      "name": "normalize_channel_indices",
+      "source_line": 191,
+      "source_end_line": 199,
+      "ast_sha256": "e36a81712d8a34d7417a1ee2c616a8bc56e017360a73dac37ce72f96f6ca3b2e"
+    },
+    {
+      "name": "read_h5_image",
+      "source_line": 202,
+      "source_end_line": 207,
+      "ast_sha256": "f69980f89cf7c146d6f662fd3b47f48b63f9452c15df0366f33766407d56e425"
+    },
+    {
+      "name": "read_h5_mask_raw",
+      "source_line": 210,
+      "source_end_line": 214,
+      "ast_sha256": "8f98efd50539d6f92239e168d04f086db43b64dd6e919118e4a00e0e13f5b37a"
+    },
+    {
+      "name": "binarize_mask",
+      "source_line": 217,
+      "source_end_line": 223,
+      "ast_sha256": "0c64b7f0b3c5b7603b64ac7d63c248dfa498b5974ec8d865248a6331533d17b8"
+    },
+    {
+      "name": "image_label_from_mask",
+      "source_line": 226,
+      "source_end_line": 234,
+      "ast_sha256": "43576bebfc1d080306e7c11aa9f8ef7114d8178bb24246241768e14da4d7d233"
+    },
+    {
+      "name": "prepare_image_shape",
+      "source_line": 237,
+      "source_end_line": 250,
+      "ast_sha256": "9ce589610d4450f2757d1526a6350199f78f200008597f801a9a9f162bfee1a1"
+    },
+    {
+      "name": "normalize_image_per_band",
+      "source_line": 253,
+      "source_end_line": 264,
+      "ast_sha256": "2f2d528b39b7626e7952448de372ee13a10ff4d2475e18f135d7a0f4b8472056"
+    },
+    {
+      "name": "resize_image_mask_if_needed",
+      "source_line": 267,
+      "source_end_line": 273,
+      "ast_sha256": "f9a490bb7c497a4cb16eb466e1a16a4f07337264aad22eb69f060f7712efc78d"
+    },
+    {
+      "name": "array_digest",
+      "source_line": 276,
+      "source_end_line": 283,
+      "ast_sha256": "fbc0f879ee26cbb6e600cc184b98c43c3cd211f4b9d26cce0580f964269690a1"
+    },
+    {
+      "name": "SharedH5Store",
+      "source_line": 525,
+      "source_end_line": 559,
+      "ast_sha256": "8b68f71dd6fccab3d587e907fc01dff82ad823e10c5e8794791fa995ed2587d3"
+    },
+    {
+      "name": "LandslideImageDataset",
+      "source_line": 562,
+      "source_end_line": 635,
+      "ast_sha256": "ac5aad4597208a3cf285a7c721695d8b3ce70e4ac032bf5431ffe53d62c7bb7b"
+    },
+    {
+      "name": "ResConvBlock",
+      "source_line": 649,
+      "source_end_line": 676,
+      "ast_sha256": "f6e345d0755780e3195d727e1bf3c3388c997dba6bf806de12ad50f4e5f0bf40"
+    },
+    {
+      "name": "SpectralTransformerBlock",
+      "source_line": 679,
+      "source_end_line": 709,
+      "ast_sha256": "51bda60c799eb63981d67c7d547dbf6ba3c14f7c897800c5d27c672f75393639"
+    },
+    {
+      "name": "TerrainPriorExtractor",
+      "source_line": 712,
+      "source_end_line": 750,
+      "ast_sha256": "66fa8ba103eebef0b699ef308e07eb4e9d9d30bb25cc9639eb6b01ca2297ee9b"
+    },
+    {
+      "name": "Encoder",
+      "source_line": 753,
+      "source_end_line": 799,
+      "ast_sha256": "a452bf82e3e74f25f0c952fd817d20cd93c0c3252d910dba0e3c095cd99040a6"
+    },
+    {
+      "name": "Decoder",
+      "source_line": 802,
+      "source_end_line": 843,
+      "ast_sha256": "9ed5c0931a195c32f7594d738eaa31aae82c8e983f6da4b1ce6d6f1bfb6ea408"
+    },
+    {
+      "name": "Autoencoder",
+      "source_line": 846,
+      "source_end_line": 857,
+      "ast_sha256": "396e634b4d83176f8b63f3d15310044a643fad7d31141b2bab2960c3955025fd"
+    },
+    {
+      "name": "DeepSVDD",
+      "source_line": 860,
+      "source_end_line": 905,
+      "ast_sha256": "3446ad37896a4f75eca065406107160699cf44b8296f308bcdfdd2a578edd439"
+    },
+    {
+      "name": "gradient_difference_loss",
+      "source_line": 911,
+      "source_end_line": 916,
+      "ast_sha256": "209e5261f54ddcfac577f72a846592e88b661c9be5b3383138a1e2e48a3fb6f6"
+    },
+    {
+      "name": "weighted_recon_loss",
+      "source_line": 919,
+      "source_end_line": 942,
+      "ast_sha256": "5052e819039234b61c75409890a829eb74abaacac653d2ba31e4e3f18895e2d8"
+    },
+    {
+      "name": "terrain_supervision_loss",
+      "source_line": 945,
+      "source_end_line": 947,
+      "ast_sha256": "c7b1b1715f04fed573d9ac1557964e93d4654945e9b6d5378c14ad49377d5900"
+    },
+    {
+      "name": "svdd_soft_boundary_loss",
+      "source_line": 950,
+      "source_end_line": 962,
+      "ast_sha256": "0cd7e1e8d854c667c410f502a72bd452b9cc45d709fc0434424d81a49394f3d4"
+    }
+  ]
+}

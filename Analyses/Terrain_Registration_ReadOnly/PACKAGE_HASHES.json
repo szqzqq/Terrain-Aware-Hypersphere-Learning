@@ -1,0 +1,23 @@
+{
+  "analysis_prepare.py": "f4554f9619cc457fb0c5aaa93d751462f1145da44097295d8db28332b56b4f9c",
+  "configure_project2.py": "3e4cbeaccfe64ab90b5a79980b4dabbf807fb6e2d20450b28a658966a76f7981",
+  "evidence/AuxOff_matched/FINAL_TEST_predictions.csv": "a634f6a7a6c8e6f25ab9380bf6789abbb364309bde862e60efb7433589d5d34f",
+  "evidence/AuxOff_matched/FROZEN.json": "05460b5cb1dbb60ec6879b94f9322a91dedfe940cf591de9a3a8c9c14bd471c1",
+  "evidence/AuxOff_matched/FROZEN_SHA256.txt": "6757c7a169a11907b4c654f01e9ed13bac7ba1f33bafccd2bc2ce559920f1944",
+  "evidence/AuxOn_matched/FINAL_TEST_predictions.csv": "324da1e23ef59f832e7f0ec386c118b9be3b4ed2cacccd0e6c081a2c4a4e1b0c",
+  "evidence/AuxOn_matched/FROZEN.json": "9731c2b0af2204cd373c1174808ee760781b962d79cde44043b0bc73fc62b7a8",
+  "evidence/AuxOn_matched/FROZEN_SHA256.txt": "10a8c0be11d12b4609c49148e97dbfb61fa88845340fc0091b40198b6ff82003",
+  "evidence/project1_Full_model_audit.json": "8bdf8ba40c16b3076c3a861d09accb922f22a6e345dafd7b7c8c05c48bc3e532",
+  "evidence/project1_full_verified.json": "fbdac44f89f5f7d2626425a00ae116809e704a45626623cb269c502731ebcdcf",
+  "evidence/test_manifest.csv": "67b9a3c5023d501fc3fc7dadb19a2a587cbad3310d923c97847cf884d07d65f9",
+  "model_reader.py": "39518b1dc7147f0b3215ccc3ddf08ac46ddb14ebc846dc3bbc8a23950c4cc997",
+  "readonly_utils.py": "a861f86ebdfabb023c964b45f269fc2583b548bc0a46ed0daa53d6d4b91d5564",
+  "reference/Full_source_READ_ONLY.txt": "dece6015fbb068284d46264deea23ff8ac0536affe0c6ccc2ebdf63cccb46573",
+  "reference/definition_manifest.json": "2ca9df47d6fc584dfb24de78edd41a4c93fa4dbb3bb0ae30b1306b420fcd46ac",
+  "reference_core.py": "b722b2f597a4767880a110eecbedc2c1813bddf99e501341655b0a6ffb7b9ee4",
+  "registration_ops.py": "408f1d9143652a487a10973f3e5fcbd3ddd27ae9911d23a139627b0dad437e78",
+  "report_project2.py": "0fce3dd659d4cb44af423e908f39fa42aaecfebbca53af5ef7f1b8bfb2496444",
+  "run_project2.py": "95d57d32f95b7ebee168533e1de027fdbef20e4710dbc66e247351fbd755a5d5",
+  "selftest_project2.py": "3187603daeb39a48055a2115b00ce004619a0a0163357dd6b19adb28156cd7ac",
+  "selftest_shared.py": "cda3ddd120f6480de1972a60bd5fdaa39502716ffdd195d97eee56e675092e64"
+}

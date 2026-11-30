@@ -1,0 +1,12 @@
+{
+  "package_hashes": {
+    "reference_core.py": "b722b2f597a4767880a110eecbedc2c1813bddf99e501341655b0a6ffb7b9ee4",
+    "paired_experiment.py": "e58d54c65f47f77deb8f620aa132d99b5f920d2b8e72b36ce509a18dce1cb2c3",
+    "paired_utils.py": "fa103a688ba317bc5d68fe5508e916e3f68f91521242f5a56e60d922fc1f5f7e",
+    "paired_report.py": "346889741eb97d65139b299043622562d23f1824d194ccda4a5f794a0a5a2509",
+    "run_pair.py": "4a173f2a2eaf78ad0a6aef48c945f2288f42a3a105da70884c0de08a79e387ed",
+    "reference/Full_source_READ_ONLY.txt": "dece6015fbb068284d46264deea23ff8ac0536affe0c6ccc2ebdf63cccb46573",
+    "reference/definition_manifest.json": "2ca9df47d6fc584dfb24de78edd41a4c93fa4dbb3bb0ae30b1306b420fcd46ac"
+  },
+  "note": "Publication extract; only the unchanged source hashes used by the original selftest are included. Local path records are omitted."
+}
