@@ -1,0 +1,5 @@
+# Keep byte-for-byte source and provenance records across Git checkouts.
+run.py -text
+original_source/** -text
+Analyses/** -text
+*.h5 binary
