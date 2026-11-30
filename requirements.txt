@@ -1,0 +1,12 @@
+# Python 3.10. Install PyTorch separately for the target CPU/CUDA platform.
+numpy==1.26.4
+pandas==2.3.3
+h5py==3.9.0
+scipy==1.15.3
+scikit-learn==1.2.2
+matplotlib==3.10.8
+tqdm==4.67.3
+
+# Transitive versions retained from the supplied environment snapshot.
+Pillow==12.1.1
+joblib==1.5.3
